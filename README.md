@@ -1,35 +1,41 @@
-# CleanAI — Privacy Policy
+# CleanAI Privacy Policy
 
-Last updated: 22 November 2026
+Last updated 19 December 2026
 
-CleanAI is an iPhone app that removes hidden data (metadata) from photos and videos you choose.
+CleanAI scans and removes metadata from files you choose on your iPhone. You do not need a CleanAI account. The Meta SDK described below is included starting with CleanAI 1.3 for iOS. Version 1.2 does not include it.
 
-## 1. What we collect
+## Your files
 
-Nothing. CleanAI has no account, no analytics, no advertising and no tracking.
+CleanAI processes selected photos, videos, documents and audio files on your device. It does not upload their contents to CleanAI or Meta. The system photo picker gives CleanAI access to the items you choose. CleanAI adds a copy to your photo library when you tap Save to Photos. Temporary working copies are deleted when you start over or reopen the app.
 
-## 2. Your photos and videos
+Removing metadata does not change how your photo looks. Social platforms may still apply labels based on their own analysis.
 
-Files you pick are processed entirely on your iPhone. They are never uploaded, and we never see them. Temporary working copies are deleted when you start over or reopen the app. CleanAI only adds to your photo library when you tap Save to Photos; it cannot read your library beyond the items you select in the system picker.
+## Advertising measurement and analytics
 
-## 3. Purchases
+Starting with CleanAI 1.3, we use the Meta (Facebook) SDK to measure ad performance and understand how people use the app. The SDK can automatically send events to Meta when you open the app, including the first launch after installation, or make an in-app purchase.
 
-Subscriptions are handled by Apple through the App Store. We do not receive your name, email address or payment details. Apple's privacy policy applies to those transactions.
+Data shared with Meta may include device identifiers, app interactions and purchase history, such as subscription events. We use these data for advertising measurement and analytics. Crash information may also be collected for diagnostics and analytics. These events are separate from the contents of the files you process.
 
-## 4. Children
+The [Meta Privacy Policy](https://www.facebook.com/privacy/policy/) explains how Meta uses and retains information and how to exercise your privacy rights with Meta.
 
-CleanAI does not knowingly collect any information from anyone, including children.
+## Subscriptions
 
-## 5. What CleanAI does and does not do
+Apple handles billing through the App Store. CleanAI does not receive your payment card details. Purchase information may be used to confirm subscription access and for the measurement described above. See [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/).
 
-CleanAI removes data stored inside your files. It does not change how your photo looks, and it cannot control labels that a platform applies based on its own analysis of an image.
+## Your choices and privacy requests
 
-## 6. Changes to this policy
+You choose which files to open and which results to save. You can review app permissions in iPhone Settings. If you contact support, we use your email address and the information you provide to respond. Please avoid sending private files.
 
-If we change this policy, we will update this page and the date above.
+To ask about access, correction, deletion, retention or withdrawal of consent, contact us at the address below. Include your app version and the nature of your request. We may need more information to identify a record. Apple and Meta manage data they hold under their respective policies.
 
-## 7. Contact and support
+## Children
 
-Questions or problems? Email [support@adooba.com](mailto:support@adooba.com).
+We do not knowingly collect personal information from children. If you believe a child has provided personal information, please contact us so we can investigate.
 
-Terms of Use: [Apple Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+## Changes and support
+
+We will update this page and the date above when the policy changes.
+
+Email [support@adooba.com](mailto:support@adooba.com).
+
+[Terms of Use (Apple Standard EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
