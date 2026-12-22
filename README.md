@@ -1,6 +1,6 @@
 # CleanAI Privacy Policy
 
-Last updated 19 December 2026
+Last updated 22 December 2026
 
 CleanAI scans and removes metadata from files you choose on your iPhone. You do not need a CleanAI account. The Meta SDK described below is included starting with CleanAI 1.3 for iOS. Version 1.2 does not include it.
 
@@ -15,6 +15,10 @@ Removing metadata does not change how your photo looks. Social platforms may sti
 Starting with CleanAI 1.3, we use the Meta (Facebook) SDK to measure ad performance and understand how people use the app. The SDK can automatically send events to Meta when you open the app, including the first launch after installation, or make an in-app purchase.
 
 Data shared with Meta may include device identifiers, app interactions and purchase history, such as subscription events. We use these data for advertising measurement and analytics. Crash information may also be collected for diagnostics and analytics. These events are separate from the contents of the files you process.
+
+Starting with iOS version 1.3.1, a successful initial photo scan in the main cleanup flow sends the event `photo_scan_completed`. This event has no app-supplied parameters: photo contents, filenames, file paths, location, embedded metadata and scan findings are not sent to Meta. The SDK attaches its standard event information, such as time, SDK identifiers and app/device information. Optional SDK screen-title/app-link metadata collection and product-improvement collection are disabled.
+
+CleanAI disables IDFA collection and does not override the system's App Tracking Transparency authorization status.
 
 The [Meta Privacy Policy](https://www.facebook.com/privacy/policy/) explains how Meta uses and retains information and how to exercise your privacy rights with Meta.
 
